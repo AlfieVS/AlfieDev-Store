@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@400;700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    
+    <title>AlfieDev Store</title>
+</head>
+
+<body> <!-- Modelo BEM: Bloque__Elemento--Modificador -->
+    <header class="header">
+        <a href="index.html">
+            <img class="header__logo" src="img/logo.png" alt="AlfieDev Store">
+        </a>
+    </header>
+
+    <nav class="barriba">
+        <a class="barriba__enlace" href="index.html">Home</a>
+        <a class="barriba__enlace barriba__enlace--activo" href="nosotros.html">Nosotros</a>
+    </nav>
+
+    <main class="contenedor">
+        <h1> Producto 1 </h1>
+
+        <div class="detalles">
+            <img class="detalles__imagen" src="img/1.jpg" alt="Producto Detalle">
+            <div class="detalles__info">
+                <p class="detalles__descripcion">Descripción detallada del producto. Aquí puedes incluir todas las características, beneficios y cualquier otra información relevante que el cliente necesite saber antes de realizar una compra.</p>
+                <p class="detalles__precio">Precio: $XX.XX</p>
+
+                <form class="tamaño">
+                    <select class="tamaño__select" id="tamaño" name="tamaño">
+                        <option value="" disabled selected>Selecciona un tamaño</option>
+                        <option value="pequeño">Pequeño</option>
+                        <option value="mediano">Mediano</option>
+                        <option value="grande">Grande</option>
+                    </select>
+                    <input class="detalles__cantidad" placeholder="Cantidad" type="number" min="1" value="1">
+                    <input class="detalles__boton" type="submit" value="Agregar al Carrito">
+                </form>
+
+            </div>   
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer__texto">Todos los derechos reservados - AlfieDev Services &copy; 2026</p>  
+    </footer>
+</body>
+</html>   

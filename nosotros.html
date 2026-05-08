@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@400;700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    
+    <title>AlfieDev Store</title>
+</head>
+
+<body> <!-- Modelo BEM: Bloque__Elemento--Modificador -->
+    <header class="header">
+        <a href="index.html">
+            <img class="header__logo" src="img/logo.png" alt="AlfieDev Store">
+        </a>
+    </header>
+
+    <nav class="barriba">
+        <a class="barriba__enlace" href="index.html">Home</a>
+        <a class="barriba__enlace barriba__enlace--activo" href="nosotros.html">Nosotros</a>
+    </nav>
+
+    <main>
+        <h1>Acerca de Nosotros</h1>
+        
+        <div class="descripcion">
+            <p class="descripcion__parrafo">AlfieDev Store es una tienda online dedicada a ofrecer productos de alta calidad a precios competitivos. Nuestra misión es proporcionar una experiencia de compra excepcional para nuestros clientes. <br><br>
+            Estoy poniendo un montón de texto de relleno, porque, la verdad, ya me empieza a dar un poco de flojera poner siempre el típico "Lorem Ipsum", entonces puedo escribir cualquier cosa como texto de muestra, o, ya si de plano me siento muy flojo, pedirle a una IA generadora de contenido para que me ayude a completar este espacio, pero aún no me siento tan flojo y además ya terminé de escribir jajajajaja. </p>
+            <img class="descripcion__imagen" src="img/nosotros.jpg" alt="Imagen Nosotros">
+        </div>
+
+        <h3 class="pregunta"> ¿Por qué comprar con nosotros? </h3>
+
+        <div class="razones">
+            <div class="razones__razon">
+                <img class="razones__icono" src="img/icono_1.png" alt="Icono Precio">
+                <div class="razones__contenido">
+                    <h4 class="razones__titulo">Está bara</h4>
+                    <p class="razones__texto">Manejamos los mejores precios del mercado.</p>
+                </div>
+            </div>
+            <div class="razones__razon">
+                <img class="razones__icono" src="img/icono_2.png" alt="Icono html5">
+                <div class="razones__contenido">
+                    <h4 class="razones__titulo">Atención al Cliente</h4>
+                    <p class="razones__texto">Nuestro equipo de atención al cliente está disponible para ayudarte con cualquier consulta o problema.</p>
+                </div>
+            </div>
+            <div class="razones__razon">
+                <img class="razones__icono" src="img/icono_3.png" alt="Icono Envío">
+                <div class="razones__contenido">
+                    <h4 class="razones__titulo">Envío Rápido</h4>
+                    <p class="razones__texto">Ofrecemos opciones de envío rápido para que recibas tus productos en el menor tiempo posible.</p>
+                </div>
+            </div>
+            <div class="razones__razon">
+                <img class="razones__icono" src="img/icono_4.png" alt="Icono Calidad">
+                <div class="razones__contenido">
+                    <h4 class="razones__titulo">Calidad Garantizada</h4>
+                    <p class="razones__texto">Cumplimos con los mayores estándares de calidad en nuestros productos.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+
+    <footer class="footer">
+        <p class="footer__texto">Todos los derechos reservados - AlfieDev Services &copy; 2026</p>  
+    </footer>
+</body>
+</html>
